@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubantu-latest
+    runs-on: ubuntu-latest
 
     steps:
 
@@ -27,7 +27,7 @@ jobs:
   deploy:
     needs: test
     if: github.ref == 'refs/heads/main'
-    runs-on: ubantu-latest
+    runs-on: ubuntu-latest
     permissions: 
       contents: read
       pages: write
